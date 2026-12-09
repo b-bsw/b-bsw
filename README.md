@@ -6,9 +6,9 @@
 
 <kbd>
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://chess-contribure.vercel.app/_/b-bsw?dark=true&weeks=53&coords=true&animate=wave&loop=true&speed=fast&bg=transparent">
-      <source media="(prefers-color-scheme: light)" srcset="https://chess-contribure.vercel.app/_/b-bsw?weeks=53&coords=true&animate=wave&loop=true&speed=fast&bg=transparent">
-      <img alt="contribute" src="https://chess-contribure.vercel.app/_/b-bsw?weeks=53&coords=true&animate=wave&loop=true&speed=fast&bg=transparent" width=1000 height=250>
+      <source media="(prefers-color-scheme: dark)" srcset="https://chess-contribure.vercel.app/_/b-bsw?dark=true&animate=activity-cascade&loop=true&speed=0.55&piece_style=pixel">
+      <source media="(prefers-color-scheme: light)" srcset="https://chess-contribure.vercel.app/_/b-bsw?animate=activity-cascade&loop=true&speed=0.55&piece_style=pixel">
+      <img alt="contribute" src="https://chess-contribure.vercel.app/_/b-bsw?dark=true&animate=activity-cascade&loop=true&speed=0.55&piece_style=pixel" width=1000 height=250>
     </picture>
 </kbd>
 
